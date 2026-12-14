@@ -89,13 +89,33 @@ section h3 {
 }
 
 .participants-list {
-  margin-left: 20px;
+  list-style: none;
   color: #555;
 }
 
 .participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
   margin-bottom: 4px;
-  padding-left: 3px;
+  padding: 5px 6px;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.delete-participant {
+  flex-shrink: 0;
+  padding: 4px 7px;
+  background: transparent;
+  font-size: 15px;
+  line-height: 1;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.delete-participant:hover {
+  background-color: #ffebee;
+  transform: scale(1.08);
 }
 
 .form-group {
